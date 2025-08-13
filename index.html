@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introdução ao Google Planilhas</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+
+        header {
+            background-color: #4caf50;
+            color: white;
+            padding: 1rem 2rem;
+            text-align: center;
+        }
+
+        main {
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 1rem;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        h1, h2 {
+            color: #4caf50;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1rem 0;
+        }
+
+        table, th, td {
+            border: 1px solid #ddd;
+        }
+
+        th, td {
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f2f2f2;
+        }
+
+        .code-block {
+            background: #f4f4f4;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            overflow-x: auto;
+        }
+
+        .activity {
+            margin-top: 2rem;
+        }
+
+        .note {
+            background: #e7f3e7;
+            border-left: 4px solid #4caf50;
+            padding: 0.5rem 1rem;
+            margin: 1rem 0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1 style="color:white;">Aula IFPI CACAM (Bach. Administração) - 13/08 - Google Planilhas</h1>
+    </header>
+    <main>
+	<h1 style="text-align:center">Atividade 1 - Primeira Aula</h1>
+        <h2>O que é Google Planilhas?</h2>
+        <p>O Google Planilhas é uma ferramenta online de criação de planilhas que permite criar, editar e compartilhar documentos de forma colaborativa e em tempo real. Ele é gratuito e acessível diretamente do navegador, sem necessidade de instalação de software.</p>
+
+        <h2>Conceitos Básicos</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Conceito</th>
+                    <th>Descrição</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Planilha</td>
+                    <td>Documento que contém tabelas organizadas em linhas e colunas.</td>
+                </tr>
+                <tr>
+                    <td>Célula</td>
+                    <td>Unidade básica de uma planilha onde os dados são inseridos.</td>
+                </tr>
+                <tr>
+                    <td>Coluna</td>
+                    <td>Conjunto de células verticais identificadas por letras (A, B, C...).</td>
+                </tr>
+                <tr>
+                    <td>Linha</td>
+                    <td>Conjunto de células horizontais identificadas por números (1, 2, 3...).</td>
+                </tr>
+                <tr>
+                    <td>Fórmula</td>
+                    <td>Instrução que realiza cálculos ou manipula dados, começando com "=".</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2>Atividades Práticas</h2>
+
+        <div class="activity">
+            <h3>Atividade 1: Criando uma Tabela Simples</h3>
+            <p>Siga os passos para criar uma tabela simples:</p>
+            <ol>
+                <li>Abra o Google Planilhas.</li>
+                <li>Crie uma tabela com 3 colunas e 4 linhas.</li>
+                <li>Insira os seguintes dados:</li>
+            </ol>
+            <table>
+                <thead>
+                     <tr>
+                        <th colspan="3" style="text-align:center;">Informações do Estudante</th>
+                    </tr>
+                    <tr>
+                        <th>Nome</th>
+                        <th>Idade</th>
+                        <th>Cidade</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Maria</td>
+                        <td>25</td>
+                        <td>São Paulo</td>
+                    </tr>
+                    <tr>
+                        <td>João</td>
+                        <td>30</td>
+                        <td>Rio de Janeiro</td>
+                    </tr>
+                    <tr>
+                        <td>Ana</td>
+                        <td>22</td>
+                        <td>Belo Horizonte</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p>Estilize a tabela:</p>
+            <ul>
+                <li>Adicione bordas às células.</li>
+                <li>Mescle as células do cabeçalho.</li>
+                <li>Adicione uma cor de fundo ao cabeçalho.</li>
+            </ul>
+        </div>
+
+        <h2>Conceitos Adicionais</h2>
+        <p>Uma célula é a menor unidade de uma planilha e pode conter valores, texto, ou até fórmulas. As fórmulas são usadas para realizar cálculos, manipular dados e automatizar tarefas repetitivas. Por exemplo:</p>
+        <ul>
+            <li>Para somar dois valores, você pode usar <code>=A1+B1</code>.</li>
+            <li>Para calcular a média de um conjunto de valores, use <code>=MÉDIA(A1:A10)</code>.</li>
+        </ul>
+        <p>Esses conceitos serão aplicados em atividades práticas.</p>
+
+        <div class="activity">
+            <h3>Atividade 2: Catálogo de Livros</h3>
+            <p>Construa uma tabela com os seguintes dados:</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Título da Obra</th>
+                        <th>Preço Unidade</th>
+                        <th>Quantidade Comprada</th>
+                        <th>Preço Total</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Livro A</td>
+                        <td>R$ 20,00</td>
+                        <td>3</td>
+                        <td>R$ 60,00</td>
+                    </tr>
+                    <tr>
+                        <td>Livro B</td>
+                        <td>R$ 35,00</td>
+                        <td>2</td>
+                        <td>R$ 70,00</td>
+                    </tr>
+                    <tr>
+                        <td>Livro C</td>
+                        <td>R$ 15,00</td>
+                        <td>4</td>
+                        <td>R$ 60,00</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <th colspan="3">Soma Total</th>
+                        <th>R$ 190,00</th>
+                    </tr>
+                </tfoot>
+            </table>
+            <p>Estilize a tabela:</p>
+            <ul>
+                <li>Adicione uma borda em toda a tabela.</li>
+                <li>Use cores alternadas para as linhas.</li>
+                <li>Adicione negrito ao cabeçalho e ao rodapé.</li>
+            </ul>
+        </div>
+
+        <div class="note">
+            <strong>Dica:</strong> Use fórmulas como <code>=A2*B2</code> para calcular os totais e <code>=SOMA(D2:D4)</code> para somar os preços totais.
+        </div>
+
+            <div class="activity">
+            <h3>Atividade 3: Planejamento Semanal</h3>
+            <p>Monte uma tabela para planejamento semanal:</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Dia</th>
+                        <th>Atividade</th>
+                        <th>Duração</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Segunda</td>
+                        <td>Estudar</td>
+                        <td>3 horas</td>
+                    </tr>
+                    <tr>
+                        <td>Terça</td>
+                        <td>Trabalho</td>
+                        <td>8 horas</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+      <div class="activity">
+    <h3>Atividade 4: Tabela com Figuras e Mesclagem de Células</h3>
+    <p>Crie uma tabela para exibir informações de produtos com imagens e mesclagem de células:</p>
+    <table>
+        <thead>
+            <tr>
+                <th>Produto</th>
+                <th>Descrição</th>
+                <th>Imagem</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Caneca Personalizada</td>
+                <td>Caneca de cerâmica com capacidade de 350ml. Disponível em várias cores.</td>
+                <td rowspan="2">
+                    <img src="https://via.placeholder.com/100" alt="Imagem Caneca" style="width:100px; height:auto;">
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2" style="text-align:center; font-weight:bold;">Preço: R$ 25,00</td>
+            </tr>
+        </tbody>
+    </table>
+    <p>Instruções:</p>
+    <ul>
+        <li>Adicione uma borda à tabela.</li>
+        <li>Use mesclagem de células para criar o rodapé de preço.</li>
+        <li>Insira imagens representativas dos produtos.</li>
+    </ul>
+</div>
+
+<div class="activity">
+    <h3>Atividade 5: Cálculo de Total Usando Fórmulas</h3>
+    <p>Crie uma tabela que calcula automaticamente o total usando fórmulas:</p>
+    <table>
+        <thead>
+            <tr>
+                <th>Item</th>
+                <th>Preço Unitário</th>
+                <th>Quantidade</th>
+                <th>Subtotal</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Notebook</td>
+                <td>R$ 3.000,00</td>
+                <td>2</td>
+                <td>=B2*C2</td>
+            </tr>
+            <tr>
+                <td>Mouse</td>
+                <td>R$ 50,00</td>
+                <td>3</td>
+                <td>=B3*C3</td>
+            </tr>
+            <tr>
+                <td>Teclado</td>
+                <td>R$ 100,00</td>
+                <td>1</td>
+                <td>=B4*C4</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <th colspan="3" style="text-align:right;">Total</th>
+                <th>=SOMA(D2:D4)</th>
+            </tr>
+        </tfoot>
+    </table>
+    <p>Instruções:</p>
+    <ul>
+        <li>Use a fórmula <code>=B2*C2</code> para calcular o subtotal de cada item.</li>
+        <li>Use a fórmula <code>=SOMA(D2:D4)</code> para calcular o total.</li>
+        <li>Adicione bordas e formatação às células para destacar os valores.</li>
+    </ul>
+</div>
+
+        <h2>Exportando e Compartilhando Planilhas</h2>
+        <p>Você pode exportar e compartilhar sua planilha seguindo estas etapas:</p>
+        <ol>
+            <li><strong>Exportar:</strong></li>
+            <ul>
+                <li>Clique em <strong>Arquivo</strong> no menu.</li>
+                <li>Selecione <strong>Fazer download</strong>.</li>
+                <li>Escolha o formato desejado, como <strong>Excel (.xlsx)</strong> ou <strong>PDF</strong>.</li>
+            </ul>
+            <li><strong>Compartilhar:</strong></li>
+            <ul>
+                <li>Clique no botão <strong>Compartilhar</strong> no canto superior direito.</li>
+                <li>Insira os endereços de e-mail das pessoas com quem deseja compartilhar.</li>
+                <li>Defina as permissões (leitura, comentário ou edição).</li>
+                <li>Clique em <strong>Enviar</strong>.</li>
+            </ul>
+        </ol>
+        <p>Agora você pode compartilhar e colaborar em tempo real com outras pessoas!</p>
+    </main>
+</body>
+</html>
